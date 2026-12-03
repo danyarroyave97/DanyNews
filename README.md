@@ -11,13 +11,14 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/LocalStorage-4B32C3?logo=databricks&logoColor=white" alt="localStorage" />
+  <a href="https://danyarroyave97.github.io/DanyNews/"><img src="https://img.shields.io/badge/Demo-en_vivo-2ea44f?logo=githubpages&logoColor=white" alt="Demo en vivo" /></a>
 </p>
 
 ## 🌐 Demo en vivo
 
-> **Demo:** _añade aquí tu enlace_ — por ejemplo: `https://TU-USUARIO.github.io/DanyNews/`
->
-> Si publicas el proyecto con **GitHub Pages**, este será el enlace de tu sitio.
+🔗 **Demo:** [https://danyarroyave97.github.io/DanyNews/](https://danyarroyave97.github.io/DanyNews/)
+
+> La demo se publica con **GitHub Pages** desde la rama `main` (carpeta raíz).
 
 ## 📖 Descripción
 
@@ -81,7 +82,7 @@ No requiere instalación ni build. Elige una de estas opciones:
 
 1. Descarga o clona el repositorio:
    ```bash
-   git clone https://github.com/TU-USUARIO/DanyNews.git
+   git clone https://github.com/danyarroyave97/DanyNews.git
    cd DanyNews
    ```
 2. Abre `index.html` en tu navegador (doble clic).
@@ -117,7 +118,7 @@ Proyecto con fines educativos y de portafolio. Las noticias enlazan a sus fuente
 ## 👤 Autor
 
 **Daniel Fernando Arroyave Marín**
-- GitHub: [@TU-USUARIO](https://github.com/TU-USUARIO)
+- GitHub: [@danyarroyave97](https://github.com/danyarroyave97)
 
 ---
 
