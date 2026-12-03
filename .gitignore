@@ -1,0 +1,30 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# Editores e IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Registros
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos temporales y respaldos
+*.tmp
+*.temp
+*.bak
+*.old
+*.backup
+*~ 
+*copia*
+
+# Dependencias y compilados (por si se añaden a futuro)
+node_modules/
+dist/
+build/

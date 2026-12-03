@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Link de páginas y librerías -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+    <script src="js/main.js"></script>
+    <title>DanyNews - Periódico Comunitario</title>
+</head>
+<body>
+    <section id="global">
+
+        <!-- Header con enlace a la portada -->
+        <header>
+            <div id="logo">
+                <a href="index.html" style="color: white; text-decoration: none;">
+                    <strong>DanyNews</strong>
+                </a>
+            </div>
+            <div id="buscador">
+                <form>
+                    <input type="text" placeholder="Buscar noticia...">
+                    <input type="submit" value="Buscar">
+                </form>
+            </div>
+            <div class="clear"></div>
+        </header>
+
+        <!-- Menú de navegación real a secciones -->
+        <nav id="Menú">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#politica">Política</a></li>
+                <li><a href="#educacion">Educación</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
+                <li><a href="#cultura">Cultura</a></li>
+                <li><a href="#deportes">Deportes</a></li>
+                <li><a href="#actualidad">Actualidad</a></li>
+            </ul>
+        </nav>
+
+        <!-- Slider (Tamaño estándar ajustado a la referencia visual) -->
+        <div id="slider">
+            <div class="bxslider">
+                <div>
+                    <a href="#cultura">
+                        <img src="assets/img/el-tio-ryan.webp" alt="¡Así fue Awooween! El concierto con el que Ryan Castro sorprendió a Bogotá y recordó sus inicios" title="¡Así fue Awooween! El concierto con el que Ryan Castro sorprendió a Bogotá y recordó sus inicios" />
+                    </a>
+                </div>                
+                <div>
+                    <a href="#educacion">
+                        <img src="assets/img/estudiante-frustrado.webp" alt="La delicada radiografía de la educación en Colombia" title="La delicada radiografía de la educación en Colombia" />
+                    </a>
+                </div>
+                <div>
+                    <a href="#tecnologia">
+                        <img src="assets/img/noticia-tecnologia.webp" alt="Inteligencia artificial y tecnología sostenible" title="Inteligencia artificial y tecnología sostenible" />
+                    </a>
+                </div>
+                <div>
+                    <a href="#politica">
+                        <img src="assets/img/rodrigo-lara.webp" alt="Esto dice la carta de renuncia de Rodrigo Lara al Ministerio del Interior." title="Esto dice la carta de renuncia de Rodrigo Lara al Ministerio del Interior." />
+                    </a>
+                </div>
+                <div>
+                    <a href="#deportes">
+                        <img src="assets/img/david-ospina.webp" alt="David Ospina cuelga los guantes tras más de 20 años de carrera" title="David Ospina cuelga los guantes tras más de 20 años de carrera" />
+                    </a>
+                </div>
+                <div>
+                    <a href="#actualidad">
+                        <img src="assets/img/cambio-climatico.webp" alt="El cambio climático también deja huella en la salud mental" title="El cambio climático también deja huella en la salud mental" />
+                    </a>
+                </div>
+            </div>
+        </div>
+       
+        <!-- CONTENEDOR PRINCIPAL -->
+        <section id="content">
+            
+            <!-- Columna de Noticias (6 noticias) -->
+            <div id="posts">
+
+                <!-- Noticia 1 (Política) -->
+                <article class="post" id="politica">
+                    <h2 id="noticia-1">Esto dice la carta de renuncia de Rodrigo Lara al Ministerio del Interior</h2>
+                    <h4>Política</h4>
+                    <span class="date">Fecha de publicación: 22 de octubre de 2026 - 03:28 p. m.</span>
+                    <img src="assets/img/rodrigo-lara.webp" alt="RodrigoLara">
+                    <p>
+                        <strong>Resumen:</strong> El exministro fue retirado de su cargo en la noche del miércoles 22 de octubre. Su reemplazo es el exprocurador Alejandro Ordóñez.
+                        <br><br>
+                        Menos de 24 horas después de que el presidente anunciara el retiro de Rodrigo Lara como jefe del Ministerio del Interior -vía redes sociales- fue presentada la carta con la que se oficializa su salida. El puesto será ocupado por el exprocurador Alejandro Ordóñez y mientras se tramita su llegada Iván Cancino estará encargado del ministerio.
+                    </p>
+                    <span class="author">Fuente: Redacción Política - elespectador.com</span><br>
+                    <a href="https://www.elespectador.com/politica/esto-dice-la-carta-de-renuncia-de-rodrigo-lara-al-ministerio-del-interior/" target="_blank" rel="noopener noreferrer" class="btnleer">Leer más</a>
+                </article>
+
+                <!-- Noticia 2 (Educación) -->
+                <article class="post" id="educacion">
+                    <h2 id="noticia-2">La delicada radiografía de la educación en Colombia</h2>
+                    <h4>Educación</h4>
+                    <span class="date">Fecha de publicación: 25 de octubre de 2026 - 08:59 a. m.</span>
+                    <img src="assets/img/estudiante-frustrado.webp" alt="EstudianteFrustrado">
+                    <p>
+                        <strong>Resumen:</strong> Es importante poner el retrovisor para conocer el terreno que se está pisando, pero también lo es poner en marcha soluciones urgentes.
+                        <br><br>
+                        El diagnóstico del estado del sector educativo presentado ante la Comisión Sexta revela debilidades y problemas complejos que comprometen la función educativa, destacando déficits presupuestales considerables y caídas en la matrícula escolar nacional.
+                    </p>
+                    <span class="author">Autor: José Consuegra Bolívar - elespectador.com</span><br>
+                    <a href="https://www.elespectador.com/punto-de-encuentro/la-delicada-radiografia-de-la-educacion-en-colombia/" target="_blank" rel="noopener noreferrer" class="btnleer">Leer más</a>
+                </article>
+
+                <!-- Noticia 3 (Tecnología) -->
+                <article class="post" id="tecnologia">
+                    <h2 id="noticia-3">Inteligencia artificial y tecnología sostenible: procesadores eficientes</h2>
+                    <h4>Tecnología</h4>
+                    <span class="date">Fecha de publicación: 22 de octubre de 2026 - 10:33 a. m.</span>
+                    <img src="assets/img/noticia-tecnologia.webp" alt="IA Sostenible">
+                    <p>
+                        <strong>Resumen:</strong> La industria tecnológica está desarrollando procesadores que distribuyen las tareas y ejecutan IA localmente para reducir el disparo en el consumo de energía.
+                        <br><br>
+                        Ante el masivo aumento del consumo eléctrico por el avance de la inteligencia artificial, los fabricantes están creando chips capaces de distribuir de forma eficiente el trabajo entre la CPU, GPU y unidades neuronales (NPU).
+                    </p>
+                    <span class="author">Fuente: JOS GUERRERO - Eltiempo.com</span><br>
+                    <a href="https://www.eltiempo.com/tecnosfera/inteligencia-artificial/inteligencia-artificial-y-tecnologia-sostenible-como-los-nuevos-procesadores-buscan-reducir-el-consumo-de-energia-3595457" target="_blank" rel="noopener noreferrer" class="btnleer">Leer más</a>
+                </article>
+
+                <!-- Noticia 4 (Cultura) -->
+                <article class="post" id="cultura">
+                    <h2 id="noticia-4">¡Así fue Awooween! El concierto con el que Ryan Castro sorprendió a Bogotá</h2>
+                    <h4>Cultura</h4>
+                    <span class="date">Fecha de publicación: Miércoles, 4 de Noviembre de 2026</span>
+                    <img src="assets/img/el-tio-ryan.webp" alt="Ryan Castro">
+                    <p>
+                        <strong>Resumen:</strong> Ryan Castro reunió a más de 53.000 personas en el estadio El Campín de Bogotá para su primer concierto 360 ("Awooween").
+                        <br><br>
+                        El cantante urbano celebró un histórico concierto en el estadio El Campín y compartió un emotivo mensaje recordando su época de juventud en la capital cuando cantaba en buses.
+                    </p>
+                    <span class="author">Autor: Andrea Lara - Elcolombiano.com</span><br>
+                    <a href="https://www.elcolombiano.com/cultura/awooween-concierto-ryan-castro-bogota-DB43064698" target="_blank" rel="noopener noreferrer" class="btnleer">Leer más</a>
+                </article>
+
+                <!-- Noticia 5 (Deportes) -->
+                <article class="post" id="deportes">
+                    <h2 id="noticia-5">David Ospina cuelga los guantes tras más de 20 años de carrera</h2>
+                    <h4>Deportes</h4>
+                    <span class="date">Fecha de publicación: 04 de noviembre de 2026 - 06:05 a. m.</span>
+                    <img src="assets/img/david-ospina.webp" alt="DavidOspina">
+                    <p>
+                        <strong>Resumen:</strong> El histórico arquero colombiano David Ospina anunció su retiro oficial del fútbol profesional tras más de 20 años de trayectoria.
+                        <br><br>
+                        El guardameta antioqueño, recordado por su paso exitoso en Europa y su emblemático paso por la selección de Colombia, puso fin a su ciclo deportivo debido a lesiones físicas recientes.
+                    </p>
+                    <span class="author">Fuente: Daniel Bello - Elespectador.com</span><br>
+                    <a href="https://www.elespectador.com/deportes/futbol-colombiano/david-ospina-cuelga-los-guantes-tras-mas-de-20-anos-de-carrera/" target="_blank" rel="noopener noreferrer" class="btnleer">Leer más</a>
+                </article>
+
+                <!-- Noticia 6 (Actualidad) -->
+                <article class="post" id="actualidad">
+                    <h2 id="noticia-6">El cambio climático también deja huella en la salud mental</h2>
+                    <h4>Actualidad</h4>
+                    <span class="date">Fecha de publicación: 05 de noviembre de 2026 - 08:57 a. m.</span>
+                    <img src="assets/img/cambio-climatico.webp" alt="Cambio Climatico Salud Mental">
+                    <p>
+                        <strong>Resumen:</strong> La crisis climática y la inminente superación del límite de 1,5 °C de calentamiento global generan graves afectaciones psicosociales.
+                        <br><br>
+                        Este fenómeno se manifiesta tanto por la exposición directa a desastres climáticos como por el surgimiento de respuestas emocionales profundas (ecoansiedad y duelo ecológico).
+                    </p>
+                    <span class="author">Autor: Redacción BIBO - Elespectador.com</span><br>
+                    <a href="https://www.elespectador.com/ambiente/bibo/el-cambio-climatico-tambien-deja-huella-en-la-salud-mental/" target="_blank" rel="noopener noreferrer" class="btnleer">Leer más</a>
+                </article>
+
+            </div>
+            
+            <!-- Barra Lateral informativa (Sidebar) -->
+            <aside id="sidebar">
+                <div id="about">
+                    <h4>¿Quiénes somos?</h4>
+                    <img src="assets/img/logo.jpg" alt="Logo_DanyNews">
+                    <p>
+                        <strong>DanyNews</strong> es un espacio informativo independiente dedicado a dar cobertura a la actualidad política, proyectos educativos, tecnología, cultura y deportes comunitarios.
+                    </p>
+                    <br><br>
+                    <div id="nombre-usuario-sidebar" class="nombre-usuario"></div>
+                    <button id="btn-logout" style="display: none;">Cerrar sesión</button>
+                </div>
+                <div class="caja-login">
+                    <h4>Iniciar Sesión</h4>
+                    <form id="login-form">
+                        <div class="campo">
+                            <label for="usuario">Usuario:</label>
+                            <input type="text" id="usuario" placeholder="Ej: admin">
+                        </div>
+
+                        <div class="campo">
+                            <label for="password">Contraseña</label>
+                            <input type="password" id="password" placeholder="Ej: 1234">
+                        </div>
+                        <button type="submit">Ingresar</button>
+                    </form>
+                    <div id="mensaje-login"></div>
+                </div>
+            </aside>
+
+        </section>
+
+        <div class="clear"></div>
+    </section>
+
+    <!-- Pie de página -->
+    <br>
+    <footer>
+        <a href="index.html" style="color: white; text-decoration: none;">
+            Daniel Fernando Arroyave Marin &copy; 2026 - DanyNews
+        </a>
+    </footer>
+</body>
+</html>
